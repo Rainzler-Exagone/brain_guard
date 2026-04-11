@@ -1,0 +1,37 @@
+{
+  "profile": {
+    "title": "أليكس جونسون",
+    "patientId": "رقم المريض: #294021",
+    "emergencyCircle": "دائرة الطوارئ",
+    "addContact": "+ إضافة جهة اتصال للطوارئ",
+    "medicalDetails": "التفاصيل الطبية",
+    "diagnosis": "التشخيص",
+    "diagnosisValue": "صرع رمعي عضلي شامل",
+    "lastEvent": "آخر نوبة كبرى",
+    "appSettings": "إعدادات التطبيق",
+    "language": "اللغة",
+    "notificationSettings": "إعدادات الإشعارات",
+    "support": "الدعم والأسئلة الشائعة",
+    "cancel": "إلغاء",
+    "add": "إضافة",
+    "namePlaceholder": "اسم جهة الاتصال",
+    "rolePlaceholder": "الدور (مثل: مقدم رعاية)",
+    "phonePlaceholder": "رقم الهاتف"
+  },
+  "dashboard": {
+    "monitor": "مراقب الوقت الفعلي",
+    "status": "حالة الموجات الدماغية",
+    "liveChannel": "إشارة مباشرة (القناة 1)",
+    "simulate": "محاكاة",
+    "runningSim": "محاكاة قيد التشغيل",
+    "liveEeg": "تخطيط دماغ مباشر",
+    "stopStream": "إيقاف البث",
+    "highSensitivity": "اكتشاف حساسية عالية",
+    "offlinePlayback": "التشغيل دون اتصال",
+    "extracting": "جاري استخراج الإشارات...",
+    "loadedFile": "ملف EDF المحمل",
+    "selectChannel": "حدد القناة:",
+    "uploadFile": "تحميل ملف .edf",
+    "uploadSubtext": "حدد ملف مخطط كهربية الدماغ لمحاكاة تيار القياس."
+  }
+}

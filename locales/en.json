@@ -1,0 +1,37 @@
+{
+  "profile": {
+    "title": "Alex Johnson",
+    "patientId": "Patient ID: #294021",
+    "emergencyCircle": "EMERGENCY CARE CIRCLE",
+    "addContact": "+ ADD EMERGENCY CONTACT",
+    "medicalDetails": "MEDICAL DETAILS",
+    "diagnosis": "DIAGNOSIS",
+    "diagnosisValue": "Generalized Tonic-Clonic Epilepsy",
+    "lastEvent": "LAST MAJOR EVENT",
+    "appSettings": "App Settings",
+    "language": "Language",
+    "notificationSettings": "Notification Settings",
+    "support": "Support & FAQ",
+    "cancel": "Cancel",
+    "add": "Add",
+    "namePlaceholder": "Contact Name",
+    "rolePlaceholder": "Role (e.g. Caregiver)",
+    "phonePlaceholder": "Phone Number"
+  },
+  "dashboard": {
+    "monitor": "REAL-TIME MONITOR",
+    "status": "Brainwave Status",
+    "liveChannel": "Live Signal Ch1",
+    "simulate": "Simulate",
+    "runningSim": "Running Sim",
+    "liveEeg": "Live EEG",
+    "stopStream": "Stop Stream",
+    "highSensitivity": "High Sensitivity Detected",
+    "offlinePlayback": "Offline File Playback",
+    "extracting": "Extracting Binary Signals...",
+    "loadedFile": "Loaded EDF File",
+    "selectChannel": "Select Channel:",
+    "uploadFile": "Upload .edf File",
+    "uploadSubtext": "Select a recorded EEG file to simulate a live telemetry stream."
+  }
+}

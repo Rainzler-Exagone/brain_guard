@@ -1,0 +1,37 @@
+{
+  "profile": {
+    "title": "Alex Johnson",
+    "patientId": "ID Patient : #294021",
+    "emergencyCircle": "CERCLE D'URGENCE",
+    "addContact": "+ AJOUTER UN CONTACT D'URGENCE",
+    "medicalDetails": "DÉTAILS MÉDICAUX",
+    "diagnosis": "DIAGNOSTIC",
+    "diagnosisValue": "Épilepsie Tonico-clonique Généralisée",
+    "lastEvent": "DERNIER ÉVÉNEMENT",
+    "appSettings": "Paramètres",
+    "language": "Langue",
+    "notificationSettings": "Notifications",
+    "support": "Aide et FAQ",
+    "cancel": "Annuler",
+    "add": "Ajouter",
+    "namePlaceholder": "Nom du contact",
+    "rolePlaceholder": "Rôle (ex: Soignant)",
+    "phonePlaceholder": "Numéro de téléphone"
+  },
+  "dashboard": {
+    "monitor": "MONITEUR EN TEMPS RÉEL",
+    "status": "État des ondes",
+    "liveChannel": "Signal en direct Ch1",
+    "simulate": "Simuler",
+    "runningSim": "Simulation",
+    "liveEeg": "EEG Direct",
+    "stopStream": "Arrêter",
+    "highSensitivity": "Haute sensibilité détectée",
+    "offlinePlayback": "Lecture Hors Ligne",
+    "extracting": "Extraction des signaux...",
+    "loadedFile": "Fichier EDF chargé",
+    "selectChannel": "Sélectionner le canal :",
+    "uploadFile": "Télécharger un fichier .edf",
+    "uploadSubtext": "Sélectionnez un fichier EEG enregistré pour simuler un flux."
+  }
+}
