@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "BrainG-Antigravity",
-    "slug": "BrainG-Antigravity",
+    "name": "BrainGuard",
+    "slug": "BrainGuard",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "braingantigravity",
+    "scheme": "brainguard",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
